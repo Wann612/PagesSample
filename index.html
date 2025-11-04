@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ポケモン紹介サイト</title>
+  <style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background-color: #f0f8ff;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #ffcb05;
+      color: #2a75bb;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    .pokemon-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 220px;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      border-top-left-radius: 15px;
+      border-top-right-radius: 15px;
+    }
+    .card h2 {
+      color: #2a75bb;
+      margin: 10px 0 0;
+    }
+    .card p {
+      padding: 0 10px 10px;
+      color: #333;
+    }
+    footer {
+      background-color: #2a75bb;
+      color: white;
+      padding: 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>ポケモン紹介サイト</header>
+
+  <div class="pokemon-container">
+    <div class="card">
+      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png" alt="ピカチュウ">
+      <h2>ピカチュウ</h2>
+      <p>タイプ：でんき<br>いつもほっぺたに電気をためているよ！</p>
+    </div>
+
+    <div class="card">
+      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png" alt="ヒトカゲ">
+      <h2>ヒトカゲ</h2>
+      <p>タイプ：ほのお<br>しっぽのほのおが消えると命の危険！</p>
+    </div>
+
+    <div class="card">
+      <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png" alt="フシギダネ">
+      <h2>フシギダネ</h2>
+      <p>タイプ：くさ・どく<br>背中のタネには栄養がたっぷり！</p>
+    </div>
+  </div>
+
+  <footer>© 2025 ポケモン紹介サイト</footer>
+</body>
+</html>
